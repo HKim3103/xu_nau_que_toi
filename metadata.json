@@ -1,0 +1,6 @@
+{
+  "name": "Xứ Nẫu Quê Tôi",
+  "description": "Kho tri thức toàn diện về lịch sử, di sản, địa lý, kinh tế Phú Yên kết hợp công cụ tra cứu địa danh theo cụm và gợi ý lịch trình du lịch cá nhân hóa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
